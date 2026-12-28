@@ -1,8 +1,8 @@
 # Skills
 
-AI skills for Claude Code: the product marketing and strategy frameworks I use as a product leader, written so Claude can run them.
+These Claude Code skills use the frameworks I rely on as a product leader for product marketing and strategy.
 
-Each skill gives Claude a framework, its templates and the questions to ask, so a strategy session starts from a structure instead of a blank page. Each one installs with a single command.
+Each skill includes questions to guide the discussion and templates to record the decisions. You can install each one with a single command.
 
 ## Available Skills
 
